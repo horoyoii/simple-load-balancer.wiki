@@ -17,8 +17,11 @@ Welcome to the simple-load-balancer wiki!
 [thread code](http://tutorials.jenkov.com/java-multithreaded-servers/multithreaded-server.html)  
 []
 
-#### Socket  
-  
+#### Java Socket  
+ * TCP socket에 대한 read와 FILE read의 차이.  
+
+ [read](https://rockdrumy.tistory.com/1079)  
+
  * Http packet을 읽을려면, CRLF에 대한 파싱과 Contents-length 라는 메타데이터로만 가능.  
 
 [CRLF](https://codereview.stackexchange.com/questions/56487/http-request-reader)  
