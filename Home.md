@@ -10,3 +10,23 @@ Welcome to the simple-load-balancer wiki!
 [Ping check methods](https://support.cloudz.co.kr/support/solutions/articles/42000055383-health-check-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)  
 
 [ping check code in java](https://neoty.tistory.com/entry/Sunscode-%EC%9E%90%EB%B0%94-%ED%95%91-%EC%B2%B4%ED%81%AC)  
+
+
+#### Multithreaded  
+
+[thread code](http://tutorials.jenkov.com/java-multithreaded-servers/multithreaded-server.html)  
+[]
+
+#### Socket  
+  
+ * Http packet을 읽을려면, CRLF에 대한 파싱과 Contents-length 라는 메타데이터로만 가능.  
+
+[CRLF](https://codereview.stackexchange.com/questions/56487/http-request-reader)  
+
+
+#### StackOverFlow  
+
+ * When close() is called in sender side, receiver can get EOF(-1).  
+
+[When](https://stackoverflow.com/questions/9542623/recommended-way-to-read-from-socket-in-http-server)  
+
