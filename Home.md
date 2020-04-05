@@ -1,6 +1,10 @@
 Welcome to the simple-load-balancer wiki!
 
 
+### Thread throws exception and catch it from main thread.  
+[how to do it](http://hochulshin.com/java-multithreading-thread-exception-handling/)  
+
+
 ### UTF-8  
 [site](https://deliciousbrains.com/how-unicode-works/)  
 
