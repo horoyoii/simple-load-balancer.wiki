@@ -1,3 +1,6 @@
+### 0. 멍청한 프락시 문제  
+[설명 1](https://goodgid.github.io/HTTP-Keep-Alive/)  
+[설명 2](https://yeojin-dev.github.io/blog/dumb-proxy/)  
 
 ### 1. gradle 사용 : build tool  
 
