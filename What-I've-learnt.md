@@ -1,6 +1,12 @@
-### 0. 멍청한 프락시 문제  
+## HTTP  
+#### 0. 멍청한 프락시 문제  
 [설명 1](https://goodgid.github.io/HTTP-Keep-Alive/)  
 [설명 2](https://yeojin-dev.github.io/blog/dumb-proxy/)  
+
+#### 1. Not Support HTTP Pipelining.  
+[mozila](https://developer.mozilla.org/ko/docs/Web/HTTP/Connection_management_in_HTTP_1.x)  
+
+
 
 ### 1. gradle 사용 : build tool  
 
