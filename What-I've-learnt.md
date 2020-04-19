@@ -1,5 +1,10 @@
 ## HTTP  
 
+### singleton is bad, then what?  
+[why?](https://softwareengineering.stackexchange.com/questions/40373/so-singletons-are-bad-then-what)  
+[DI](https://poqw.github.io/di_1/)  
+
+
 ### newFixedThreadPool vs newCachedThreadPool  
 newCachedThreadPool의 경우 task를 처리할 worker가 없으면 큐에 들어가는 것이 아닌, 즉시 하나 더 생성한다.  
 LB의 경우 traffic마다 thread 생성하면 문제가 되기에, FixedThreadPool이 적합  
