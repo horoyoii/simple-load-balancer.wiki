@@ -10,6 +10,8 @@ newCachedThreadPool의 경우 task를 처리할 worker가 없으면 큐에 들�
 LB의 경우 traffic마다 thread 생성하면 문제가 되기에, FixedThreadPool이 적합  
 
 [어떤 쓰레드풀 타입을 선택해야할까](https://stackoverflow.com/questions/949355/executors-newcachedthreadpool-versus-executors-newfixedthreadpool)  
+[executorService.execute() 함수 자체는 동기화가 필요없나?](https://stackoverflow.com/questions/17162150/do-i-need-to-synchronize-executorservice-execute)  
+
 
 
 ### 멍청한 프락시 문제  
