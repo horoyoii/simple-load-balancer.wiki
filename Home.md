@@ -1,5 +1,12 @@
 Welcome to the simple-load-balancer wiki!
 
+# 1. Static Contents Caching  
+## 1.1. 참고자료  
+### [구글 가이드 : 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=ko)  
+### [MDN cache-control](https://developer.mozilla.org/ko/docs/Web/HTTP/Headers/Cache-Control)  
+
+
+
 ### 1. TCP Bridging Source code  
 [source code](https://www.nakov.com/books/inetjava/source-code-html/Chapter-1-Sockets/1.4-TCP-Sockets/TCPForwardServer.java.html)  
 
