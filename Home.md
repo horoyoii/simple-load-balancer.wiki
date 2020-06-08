@@ -6,6 +6,16 @@ Welcome to the simple-load-balancer wiki!
 ### [MDN cache-control](https://developer.mozilla.org/ko/docs/Web/HTTP/Headers/Cache-Control)  
 
 
+# 2. Keep Alive 처리  
+
+## 1.1. [keep alive 처리](https://feel5ny.github.io/2019/09/04/HTTP_004_02/)  
+
+
+
+#
+#
+#
+#
 
 ### 1. TCP Bridging Source code  
 [source code](https://www.nakov.com/books/inetjava/source-code-html/Chapter-1-Sockets/1.4-TCP-Sockets/TCPForwardServer.java.html)  
