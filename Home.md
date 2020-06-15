@@ -12,7 +12,11 @@ Welcome to the simple-load-balancer wiki!
 
 
 
-#
+# 문자열 Encoding  
+[d2 인코딩 정리글](https://d2.naver.com/helloworld/76650)  
+
+
+
 #
 #
 #
