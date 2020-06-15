@@ -10,9 +10,10 @@ Welcome to the simple-load-balancer wiki!
 
 ## 1.1. [keep alive 처리](https://feel5ny.github.io/2019/09/04/HTTP_004_02/)  
 
+# 3. timeout 처리  
+## 502 Bad Gateway vs 504 Gateway Time-out
 
-
-# 문자열 Encoding  
+# 4. 문자열 Encoding  
 [d2 인코딩 정리글](https://d2.naver.com/helloworld/76650)  
 
 
