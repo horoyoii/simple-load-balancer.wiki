@@ -1,20 +1,22 @@
 Welcome to the simple-load-balancer wiki!
 
-# 1. Static Contents Caching  
-## 1.1. 참고자료  
+## 1. Static Contents Caching  
+#### 1.1. 참고자료  
 ### [구글 가이드 : 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=ko)  
 ### [MDN cache-control](https://developer.mozilla.org/ko/docs/Web/HTTP/Headers/Cache-Control)  
 
+## 2. Keep Alive 처리  
 
-# 2. Keep Alive 처리  
+#### 1.1. [keep alive 처리](https://feel5ny.github.io/2019/09/04/HTTP_004_02/)  
 
-## 1.1. [keep alive 처리](https://feel5ny.github.io/2019/09/04/HTTP_004_02/)  
-
-# 3. timeout 처리  
+## 3. timeout 처리  
 ## 502 Bad Gateway vs 504 Gateway Time-out
 
-# 4. 문자열 Encoding  
+## 4. 문자열 Encoding  
 [d2 인코딩 정리글](https://d2.naver.com/helloworld/76650)  
+
+## 5. configuration library  
+#### [lightbend/config](https://github.com/lightbend/config)  
 
 
 
